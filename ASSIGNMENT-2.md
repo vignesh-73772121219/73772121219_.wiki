@@ -23,4 +23,14 @@ c. Push the new image to the dockerhub
 ## 2. Configure Prometheus to scrape basic metrics from the machine itself. 
 ## 3. Confirm that Prometheus is up and running by accessing its web interface 
 ## 4. Check the "Targets" page to ensure that Prometheus is successfully scraping metrics.
+# Q4: Grafana 
+## 1. Download and install Grafana in the Ubuntu VM 
+## 2. Configure Prometheus as a data source in Grafana. 
+## 3. Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+## 4. Document all the steps in GitHub Wiki 
+# Q5: Poster Designing and Presentation: 
+## 1. Create a poster by taking any one of the topics in the given syllabus of DevOps.
+## 2. Please feel free to use any tool by your own.
+## 3. This should be printed in an A3 Sheet.
+## 4. This is a not a group project.
 
