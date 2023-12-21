@@ -1,6 +1,7 @@
 # Q1 : Virtualization
 
 ## 1)Download and install Virtual Box 
+![Screenshot (4)](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/84d90785-a0b8-4e71-9e35-88b1f8723714)
 
 
 ## 2)Download the Ubuntu VM from osboxes.org
